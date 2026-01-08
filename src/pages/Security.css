@@ -1,0 +1,243 @@
+.security-page {
+  padding: 24px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.security-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 24px;
+}
+
+.security-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.security-card h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 20px;
+}
+
+.policy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.policy-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.policy-item span {
+  color: #666;
+}
+
+.policy-item strong {
+  color: #333;
+}
+
+.note {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #999;
+  font-style: italic;
+}
+
+.mfa-status {
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.mfa-status.enabled {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.mfa-status.disabled {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.setup-button, .disable-button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.setup-button {
+  background: #6200ee;
+  color: white;
+}
+
+.setup-button:hover {
+  background: #5200cc;
+}
+
+.disable-button {
+  background: #f44336;
+  color: white;
+}
+
+.disable-button:hover {
+  background: #d32f2f;
+}
+
+.mfa-setup {
+  margin-top: 16px;
+}
+
+.qr-code {
+  display: block;
+  margin: 16px auto;
+  max-width: 200px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+.mfa-setup code {
+  background: #f5f5f5;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+.verify-section {
+  margin-top: 16px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mfa-input {
+  flex: 1;
+  min-width: 150px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 4px;
+}
+
+.verify-button, .cancel-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.verify-button {
+  background: #4caf50;
+  color: white;
+}
+
+.verify-button:hover {
+  background: #45a049;
+}
+
+.cancel-button {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.cancel-button:hover {
+  background: #d0d0d0;
+}
+
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sessions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.revoke-all-button {
+  padding: 6px 12px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.revoke-all-button:hover {
+  background: #f57c00;
+}
+
+.session-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  border-left: 4px solid #6200ee;
+}
+
+.session-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.session-info div {
+  display: flex;
+  gap: 8px;
+}
+
+.session-info strong {
+  min-width: 100px;
+  color: #666;
+}
+
+.revoke-button {
+  padding: 6px 12px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.revoke-button:hover {
+  background: #d32f2f;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 20px;
+  color: #999;
+}
+

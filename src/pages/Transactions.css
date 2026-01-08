@@ -1,0 +1,164 @@
+.transactions-page {
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-200);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.page-header h2 {
+  color: var(--gray-900);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+
+.date-select {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.commission-card {
+  background: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.commission-card h3 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.commission-stats {
+  display: flex;
+  gap: 32px;
+}
+
+.commission-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.commission-item .label {
+  font-size: 12px;
+  color: #666;
+}
+
+.commission-item .value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #6200ee;
+}
+
+.transactions-table {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-200);
+  background: var(--bg-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.transactions-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transactions-table th {
+  background: linear-gradient(135deg, var(--gray-50) 0%, var(--bg-primary) 100%);
+  padding: 16px;
+  text-align: left;
+  font-weight: 700;
+  color: var(--gray-700);
+  border-bottom: 2px solid var(--gray-200);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.transactions-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--gray-100);
+  color: var(--gray-700);
+  font-size: 14px;
+}
+
+.transactions-table tr:hover {
+  background: var(--gray-50);
+}
+
+.type-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.type-deposit {
+  background: #d4edda;
+  color: #155724;
+}
+
+.type-withdrawal {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.type-transfer {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.type-escrowhold {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.type-release {
+  background: #d4edda;
+  color: #155724;
+}
+
+.type-commission {
+  background: #e2e3e5;
+  color: #383d41;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-failed {
+  background: #f8d7da;
+  color: #721c24;
+}
